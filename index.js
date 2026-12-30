@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", (req, res) => {
-  res.send("Hello, this is my app!");
+  res.send("Sup");
 });
 
 const port = process.env.PORT || 3000;
